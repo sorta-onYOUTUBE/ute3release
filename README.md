@@ -19,9 +19,9 @@
 - 6.0.1.1 > July 12
 - There is kind of no point to update it, My support are patches to fix bugs and preserve the script hub.
 # ***GEN 2 HYBRID NEPTUNE***
-# NEPTUNE 6.0.5 SRHe > planned release August 12 to October 27 
+# NEPTUNE 6.0.5 SRHe > canceled and merged into OMEGA ORGINS I
 # ***GEN 2 OMEGA***
-# OMEGA ORIGINS I > planned release August 14
+# OMEGA ORIGINS I > December 6, 2026 - Jan 31, 2025 security patches
 # ORGINS ESP for YETTA ORGINS ALPHA- August 5
 - The most powerful ESP ever. It can check the player's name, studs away, hitbox, health, and even their inventory. and it even has a feature where a line spans across you and a player, which is OP in my experience. since all the other ESP, if they don't have this, You can know where they are but the question is, how far are they and are they behind a wall, And also one thing that strengthens this, It can also set every object to 0.5 Transparency which allows you to see everything.
 # ORGINS INV > August 6, 2026
