@@ -1440,6 +1440,42 @@ OT_FlyUpBtn.MouseLeave:Connect(function() OT_flyUD=0 end)
 OT_FlyDnBtn.MouseButton1Down:Connect(function() OT_flyUD=-1 end)
 OT_FlyDnBtn.MouseButton1Up:Connect(function() OT_flyUD=0 end)
 OT_FlyDnBtn.MouseLeave:Connect(function() OT_flyUD=0 end)
+-- FCAM KEYBOARD VERTICAL CONTROLS
+local FCAM_KeyUp = false
+local FCAM_KeyDown = false
+
+local function FCAM_UpdateVertical()
+    if FCAM_KeyUp and not FCAM_KeyDown then
+        OT_flyUD = 1
+    elseif FCAM_KeyDown and not FCAM_KeyUp then
+        OT_flyUD = -1
+    else
+        OT_flyUD = 0
+    end
+end
+
+UIS.InputBegan:Connect(function(input, processed)
+    if processed or UIS:GetFocusedTextBox() then return end
+
+    if input.KeyCode == Enum.KeyCode.E then
+        FCAM_KeyUp = true
+        FCAM_UpdateVertical()
+    elseif input.KeyCode == Enum.KeyCode.Q then
+        FCAM_KeyDown = true
+        FCAM_UpdateVertical()
+    end
+end)
+
+UIS.InputEnded:Connect(function(input)
+    if input.KeyCode == Enum.KeyCode.E then
+        FCAM_KeyUp = false
+        FCAM_UpdateVertical()
+    elseif input.KeyCode == Enum.KeyCode.Q then
+        FCAM_KeyDown = false
+        FCAM_UpdateVertical()
+    end
+end)
+
 local function OT_flyMultShow()
     OT_FlyMultLbl.Text="x"..OT_flyMult
     logT("FLY walk-fly speed x"..OT_flyMult,true)
