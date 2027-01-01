@@ -49,7 +49,7 @@ Codenames:
 2h.6.0.5: Neptune
 2h.6.0.5.1: Lone Planet
 
-2hb.1d: Omega
+2hb.1d: Alpha
 2hb.1: Codenamed 'Omega'
 2hc.1: Snowflake
 2s.1: Fireworks
